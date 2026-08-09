@@ -32,7 +32,7 @@ export const Navbar = ({ activePage, setActivePage }) => {
           <div className="brand-icon-wrap">
             <Shield size={24} />
           </div>
-          <span>Digital Survival Kit</span>
+          <span>Netwise</span>
         </div>
 
         <ul className={`nav-links ${mobileMenuOpen ? 'mobile-open' : ''}`}>

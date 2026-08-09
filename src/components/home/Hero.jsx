@@ -25,10 +25,13 @@ export const Hero = ({ setActivePage }) => {
               <Sparkles size={14} /> 100% Free & Accessible Digital Safety Platform
             </div>
 
-            <h1>Become Safer & More Confident Online</h1>
+            <h1>Netwise</h1>
+            <p style={{ fontSize: '1.2rem', fontWeight: 600, color: 'var(--color-accent-teal)', marginBottom: '0.75rem' }}>
+              Navigate the digital world with confidence.
+            </p>
 
             <p className="hero-subtitle">
-              Learn practical digital survival skills, spot online scams, practice realistic security scenarios, and analyze suspicious messages in seconds.
+              Learn practical digital safety skills, spot online scams, practice realistic security scenarios, and analyze suspicious messages in seconds.
             </p>
 
             <div className="hero-actions">
@@ -55,7 +58,7 @@ export const Hero = ({ setActivePage }) => {
                   </div>
                   <div>
                     <h4 style={{ fontSize: '1rem' }}>Safety Status: Protected</h4>
-                    <span style={{ fontSize: '0.8rem', color: 'var(--text-subtle)' }}>Your Digital Survival Kit</span>
+                    <span style={{ fontSize: '0.8rem', color: 'var(--text-subtle)' }}>Your Netwise Hub</span>
                   </div>
                 </div>
                 <span className="badge badge-emerald">Active</span>

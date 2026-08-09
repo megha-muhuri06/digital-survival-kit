@@ -1,4 +1,4 @@
-/* 9 Core Digital Survival Kit Topics & Lessons */
+/* 9 Core Netwise Topics & Lessons */
 
 export const TOPICS = [
   {

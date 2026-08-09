@@ -16,10 +16,10 @@ export const Footer = ({ setActivePage }) => {
               <div className="brand-icon-wrap">
                 <Shield size={20} />
               </div>
-              <span>Digital Survival Kit</span>
+              <span>Netwise</span>
             </div>
             <p className="footer-brand-desc">
-              Empowering everyday internet users with practical safety skills, privacy confidence, and fraud awareness.
+              Navigate the digital world with confidence. Empowering everyday internet users with practical safety skills, privacy confidence, and fraud awareness.
             </p>
             <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginTop: '1rem', color: 'var(--color-accent-teal)', fontSize: '0.875rem', fontWeight: 600 }}>
               <Lock size={16} /> 100% Private & Free Educational Tool
@@ -54,7 +54,7 @@ export const Footer = ({ setActivePage }) => {
 
         <div className="footer-bottom">
           <div>
-            © {new Date().getFullYear()} Digital Survival Kit. Empowering safe digital citizens everywhere.
+            © {new Date().getFullYear()} Netwise. Empowering safe digital citizens everywhere.
           </div>
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.35rem' }}>
             Designed with <Heart size={14} color="var(--color-accent-rose)" fill="var(--color-accent-rose)" /> for digital safety.

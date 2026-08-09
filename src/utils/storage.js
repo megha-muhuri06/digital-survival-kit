@@ -1,5 +1,5 @@
-/* LocalStorage Helper with fallback schema */
-const STORAGE_KEY = 'digital_survival_kit_progress_v1';
+const PRIMARY_STORAGE_KEY = 'netwise_progress_v1';
+const LEGACY_STORAGE_KEY = 'digital_survival_kit_progress_v1';
 
 const defaultProgress = {
   completedLessons: [],
@@ -20,7 +20,7 @@ const defaultProgress = {
 
 export const getStoredProgress = () => {
   try {
-    const data = localStorage.getItem(STORAGE_KEY);
+    const data = localStorage.getItem(PRIMARY_STORAGE_KEY) || localStorage.getItem(LEGACY_STORAGE_KEY);
     if (!data) return defaultProgress;
     const parsed = JSON.parse(data);
     return { ...defaultProgress, ...parsed };
@@ -32,7 +32,7 @@ export const getStoredProgress = () => {
 
 export const saveStoredProgress = (progress) => {
   try {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(progress));
+    localStorage.setItem(PRIMARY_STORAGE_KEY, JSON.stringify(progress));
   } catch (e) {
     console.error('Error saving LocalStorage progress:', e);
   }
@@ -40,7 +40,8 @@ export const saveStoredProgress = (progress) => {
 
 export const clearStoredProgress = () => {
   try {
-    localStorage.removeItem(STORAGE_KEY);
+    localStorage.removeItem(PRIMARY_STORAGE_KEY);
+    localStorage.removeItem(LEGACY_STORAGE_KEY);
   } catch (e) {
     console.error('Error resetting progress:', e);
   }

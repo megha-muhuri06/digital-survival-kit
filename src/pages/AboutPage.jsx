@@ -15,7 +15,10 @@ export const AboutPage = () => {
     <div className="container main-content" style={{ maxWidth: '900px' }}>
       <div className="section-header">
         <span className="badge badge-teal" style={{ marginBottom: '0.75rem' }}>About Platform</span>
-        <h1>Digital Survival Kit</h1>
+        <h1>Netwise</h1>
+        <p style={{ fontSize: '1.1rem', fontWeight: 600, color: 'var(--color-accent-teal)', marginBottom: '0.5rem' }}>
+          Navigate the digital world with confidence.
+        </p>
         <p>A social-impact educational platform dedicated to building digital safety, privacy confidence, and fraud resilience for everyone.</p>
       </div>
 
@@ -27,7 +30,7 @@ export const AboutPage = () => {
           </div>
           <h3 style={{ fontSize: '1.2rem', marginBottom: '0.5rem' }}>Our Social Impact Mission</h3>
           <p style={{ fontSize: '0.925rem', lineHeight: 1.6 }}>
-            The internet should be a safe space for everyone, regardless of technical background. Digital Survival Kit bridges the digital literacy gap with simple, non-jargon educational tools.
+            The internet should be a safe space for everyone, regardless of technical background. Netwise bridges the digital literacy gap with simple, non-jargon educational tools.
           </p>
         </div>
 
@@ -37,7 +40,7 @@ export const AboutPage = () => {
           </div>
           <h3 style={{ fontSize: '1.2rem', marginBottom: '0.5rem' }}>Privacy Pledge</h3>
           <p style={{ fontSize: '0.925rem', lineHeight: 1.6 }}>
-            We practice what we teach. Digital Survival Kit operates 100% locally in your web browser. We never collect, track, or sell your typed messages, links, or progress data.
+            We practice what we teach. Netwise operates 100% locally in your web browser. We never collect, track, or sell your typed messages, links, or progress data.
           </p>
         </div>
       </div>
